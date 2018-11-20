@@ -9,14 +9,17 @@ Mit diesem Button gelangst du zurück zur Übersicht über alle Spiele.
 Dieser Timer zählt unerbittlich auf 1 Minute. Ist 1 Minute verstrichen wird die erwähnte Miete fällig.
 Hast du diese Miete nicht auf der Seite, geht deine Dönerbude pleite und das Spiel ist beendet
 
-## 3. Verkaufte Döner
+## 3. Döner Clicker
+Das wichtigste Element des Spiels, klicke den Döner so häufig wie möglich an. Mit jedem Klick verkaufst du einen Döner mehr und du erreichst die Monatsmiete schneller.
+
+## 4. Verkaufte Döner
 Hier siehst du wie viele Döner du insgesamt schon verkauft hast.
 
-## 4. Kasse
+## 5. Kasse
 Hier wird dein mühsam erklicktes Geld angezeigt. Die Kasse ist dein Kontostand und ermöglicht es dir bestimmte Items zu Kaufen um die Monatsmiete schneller zu erreichen. Mit der Kasse muss auch die Monatsmiete beglichen werden.
 
-## 5. Dönerpreis
+## 6. Dönerpreis
 Hier siehts du wie viel ein Döner in deiner Dönerbude gerade kostet. Du kannst mit jedem Item dass du kaufst den Dönerpreis ein wenig erhöhen und so schneller die Monatsmiete erreichen.
 
-## 6. Items
+## 7. Items
 Kaufe Items um deinen Döner teurer zu verkaufen, damit du die Monatsmiete bezahlen kannst.
